@@ -35,11 +35,12 @@ Diagrammes avec trois  grands points
 ### Définitions
 -Langage déclaratif et modèle relationnel
 -Distinction entre SGBD et SGBR
-     
-### Types 
-INTEGER :
+  
 
-Ce type permet de stocker des entiers signés codés sur 4 octets.
+## Utilisation de mySQL   
+### Types 
+INTEGER : stockage d'entiers entiers signés codés sur 4 octets.
+
 BIGINT :
 
 Ce type permet de stocker des entiers signés codés sur 8 octets.
@@ -55,7 +56,7 @@ Ce type de données permet de stocker des données numériques à la fois entiè
 
 CHAR(longueur) :
 
-Ce type de données permet de stocker des chaînes de caractères de longueur fixe. longueur doit être inférieur à 255, sa valeur par défaut est 1.
+chaînes de caractères de longueur fixe. longueur doit être inférieur à 255, sa valeur par défaut est 1.
 
 VARCHAR(longueur) :
 
