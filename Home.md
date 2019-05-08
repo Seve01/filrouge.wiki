@@ -18,6 +18,10 @@ SQL est un langage de manipulation de données (LMD), il permet donc, à l'aide 
 
 Exemple de requêtes :
 
+### Quelles sont les types de données SQL ?
+
+Faire un tableau affichant les différents types de données
+
 ## Système de Gestion de Base de Données
 
 ### Introduction
